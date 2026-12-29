@@ -1,10 +1,10 @@
-# Dutta Dental Clinic demo
+# Dutta Dental Clinic: proposal and demo
 
-A clickable demo of a personalized patient management web app. By Ayushman Dey, Third Peak Solutions.
+The initial proposal website, and a clickable demo of a personalized patient management web app. By Ayushman Dey, Third Peak Solutions.
 
 **This is a demo, not the real system.** All patients, prices and inventory are made up. There is no login, database or backup, and WhatsApp booking is simulated. Do not enter real patient details.
 
-## What you can try
+## What you can try in the demo
 
 - Add a treatment to a patient and see it join the same bill
 - Change a price and watch the total update
@@ -14,8 +14,9 @@ A clickable demo of a personalized patient management web app. By Ayushman Dey, 
 
 ## Links
 
-- Live demo: https://dutta-dental-demo.netlify.app
-- Initial proposal: [initial-proposal.pdf](initial-proposal.pdf)
+- Proposal website: https://dutta-dental-demo.netlify.app
+- Initial Demo Draft 1: https://dutta-dental-demo.netlify.app/demo/
+- Proposal as PDF: [initial-proposal.pdf](initial-proposal.pdf)
 
 ## Run it
 
@@ -23,8 +24,7 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder. 
 
 ## Files
 
-- `index.html`: the page
-- `styles.css`: the design
-- `app.js`: sample data and behaviour
-- `initial-proposal.pdf`: the pitch, with buttons that open the live demo
+- `index.html`, `pitch.css`: the proposal website
+- `demo/`: the demo app (sample data and behaviour are in `demo/app.js`)
+- `initial-proposal.pdf`: the phone version of the proposal
 - `netlify.toml`: hosting settings
