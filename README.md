@@ -12,6 +12,11 @@ A clickable demo of a personalized patient management web app. By Ayushman Dey, 
 - Update the inventory
 - Book a visit in the simulated WhatsApp chat (later phase)
 
+## Links
+
+- Live demo: https://dutta-dental-demo.netlify.app
+- Initial proposal: [initial-proposal.pdf](initial-proposal.pdf)
+
 ## Run it
 
 Open `index.html` in a browser, or run `python3 -m http.server` in this folder. There is no build step. A refresh resets the demo.
@@ -21,4 +26,5 @@ Open `index.html` in a browser, or run `python3 -m http.server` in this folder. 
 - `index.html`: the page
 - `styles.css`: the design
 - `app.js`: sample data and behaviour
+- `initial-proposal.pdf`: the pitch, with buttons that open the live demo
 - `netlify.toml`: hosting settings
